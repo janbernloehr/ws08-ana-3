@@ -95,7 +95,7 @@ Beweis siehe Skript Prof. Pöschel Seite 61f, man muss lediglich die Norm als
 Metrik interpretieren.\qedhere
 \end{proof}
 
-Wir wissen bereits, dass nicht jeder metrische Raum volltändig ist und nur in
+Wir wissen bereits, dass nicht jeder metrische Raum vollständig ist und nur in
 vollständigen Räumen folgt aus der Cauchyeigenschaft die Konvergenz. Die
 Umkehrung gilt aber immer.
 
@@ -451,8 +451,8 @@ Sei $D\subseteq X, f: D\to Y$
 \begin{enumerate}
   \item $f$ heißt \emph{stetig} in $x_0\in D$, falls
   \begin{align*}
-  \forall \ep > 0 \exists \delta > 0 \forall x\in D : d_X(x,x_0) < \delta 
-  \Rightarrow d_Y(f(x_0), f(x)) < \ep.
+  \forall \ep > 0 \exists \delta > 0 \forall x\in D : d_X(x,x_0) < \delta
+  \Rightarrow d_Y(f(x), f(x_0)) < \ep.
   \end{align*}
   Äquivalent lässt sich Stetigkeit mit einem Folgenkriterium definieren. $f$
   ist stetig in $x_0$, falls für alle Folgen $(x_n)$ in $D$ mit $x_n \to x_0$
@@ -519,7 +519,7 @@ Da $(x_p)$ beliebig war, folgt $\lim\limits_{x\to\xi} f(x) =
 \label{bem:1.23}
 Die selben Sätze gelten für Reihen, man muss sie nur als Folge von
 Partialsummen lesen.\\
-Sei z.B. $f_n(x)\in C(D\to Y)$, $Y$ Bannachraum und $\sum\limits_{n=1}^\infty
+Sei z.B. $f_n(x)\in C(D\to Y)$, $Y$ Banachraum und $\sum\limits_{n=1}^\infty
 f_n(x)$\footnote{Achtung: Mit $\sum\limits_{n=1}^\infty a_n$ kann sowohl
 Reihe selbst, als auch ihr Grenzwert gemeint sein.} gleichmäßig konvergent auf $D$, dann folgt auch
 $\sum\limits_{n=1}^\infty f_n(x) \in C(D\to Y)$.\maphere
@@ -565,7 +565,7 @@ für $n>N_\ep$.\qedhere
 
 \begin{prop}
 \label{prop:1.26}
-Sei $f_n\in C^1([a,b]\to Y)$, $(Y,\norm{\cdot})$ Bannachraum. Existieren
+Sei $f_n\in C^1([a,b]\to Y)$, $(Y,\norm{\cdot})$ Banachraum. Existieren
 $x_0\in[a,b]$ und $\ph\in C([a,b]\to Y)$ so, dass $(f_n(x_0))$ konvergent ist
 und gilt $f_n'\unito \ph$ auf $[a,b]$, dann folgt:
 \begin{enumerate}
@@ -616,11 +616,11 @@ Dann gilt für die \emph{Potenzreihe}
 f(z) = \sum\limits_{n=1}^\infty a_n (z-z_0)^n,
 \end{align*}
 \begin{enumerate}[label=(\roman{*})]
-  \item\label{prop:1.16:1} $f(z)$ konvergiert absolut, falls $\abs{z-z_0} < R$,
-  \item\label{prop:1.16:2} $f(z)$ divergiert, falls $\abs{z-z_0} > R$,
-  \item\label{prop:1.16:3} $f(z)$ konvergiert gleichmäßig auf der Menge
+  \item\label{prop:1.27:1} $f(z)$ konvergiert absolut, falls $\abs{z-z_0} < R$,
+  \item\label{prop:1.27:2} $f(z)$ divergiert, falls $\abs{z-z_0} > R$,
+  \item\label{prop:1.27:3} $f(z)$ konvergiert gleichmäßig auf der Menge
   $\setdef{z\in\C}{\abs{z-z_0} \le R'}$ für jedes $R'\in (0,R)$,
-  \item\label{prop:1.16:4} $f(z)$ ist stetig auf $\setdef{z}{\abs{z-z_0} < R}$.
+  \item\label{prop:1.27:4} $f(z)$ ist stetig auf $\setdef{z}{\abs{z-z_0} < R}$.
 \end{enumerate}
 $R$ nennt man den \emph{Konvergenzradius} der Potenzreihe.\fishhere
 \end{prop}
@@ -646,7 +646,7 @@ $\sum\limits_{n=1}^\infty a_n(z-z_0)^n$ absolut.
   \limsup \sqrt[n]{\abs{a_n}} - \ep\right)\abs{z-z_0}}^{n_k} \\ &= \abs{\frac{\abs{z-z_0}}{R} - \ep\abs{z-z_0}}^{n_k} > 1,
   \end{align*}
 für $\ep$ hinreichend klein. Damit divergiert die Potenzreihe.
-  \item Aus \ref{prop:1.16:1} folgt $\sum\abs{a_n} {R'}^n$ ist konvergent. 
+  \item Aus \ref{prop:1.27:1} folgt $\sum\abs{a_n} {R'}^n$ ist konvergent. 
   Für $z\in\C$ mit $\abs{z-z_0} \le R'$ folgt damit für $N>N_\ep$,
   \begin{align*}
   \sum\limits_{n=N}^\infty \abs{a_n(z-z_0)^n} \le \sum\limits_{n=N}^\infty
